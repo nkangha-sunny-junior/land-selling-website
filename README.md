@@ -1,6 +1,6 @@
 # Vision-H — Real Estate & Investment Platform (Douala)
 
-Vision-H is a modern real estate platform tailored for land sales and investment opportunities in Douala, Cameroon (featuring key locations such as Nkake and Massoumbou). Built using Next.js, React, Tailwind CSS, and Supabase, the project delivers a responsive, performant user experience for land acquisition and project showcases.
+Vision-H is a modern real estate web platform tailored for land sales and investment opportunities in Douala, Cameroon (featuring key development locations such as **Nkake** and **Massoumbou**). Built using Next.js, React, Tailwind CSS, and Supabase, the project delivers a responsive, performant user experience for land acquisition, project showcases, automated receipt generation, and backend business logic.
 
 ---
 
